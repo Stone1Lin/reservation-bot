@@ -1,0 +1,17 @@
+requests>=2.31.0
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+pytesseract>=0.3.10
+opencv-python>=4.8.0
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+loguru>=0.7.0
+pandas>=2.0.0
+
+# 反機器人檢測套件
+undetected-chromedriver>=3.5.5
+selenium-stealth>=1.0.6
+
+# 可選：使用 Playwright 作為替代方案
+# playwright>=1.40.0 
